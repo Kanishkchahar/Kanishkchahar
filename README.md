@@ -2,10 +2,10 @@
 
 ### <img src="assets/prompt.svg" alt="~ ❯" align="center"> <samp>whoami</samp>
 
-I’m **Kanishk Chahar**, an engineering student focused on **DevSecOps and cybersecurity**. I automate Linux workspace setup, test it in CI, and build tools to check domain security and cloud costs.
+I’m **Kanishk Chahar**, an engineering student working on **DevSecOps and cybersecurity**. I build Python tools for AWS and domain security, test Linux installers in CI, and analyze packet captures with Wireshark.
 
 **Open to DevOps, DevSecOps, and cybersecurity roles.**<br>
-[LinkedIn](https://www.linkedin.com/in/kanishk-chahar34) · [Email](mailto:kanishkchahar34@gmail.com) · [All repositories](https://github.com/Kanishkchahar?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/kanishk-chahar34) · [Email](mailto:kanishkchahar34@gmail.com) · [TryHackMe](https://tryhackme.com/p/101kanishk) · [Credly](https://www.credly.com/users/kanishk-chahar) · [Repositories](https://github.com/Kanishkchahar?tab=repositories)
 
 ### <img src="assets/prompt.svg" alt="~ ❯" align="center"> <samp>ls devsecops/</samp>
 
@@ -17,9 +17,9 @@ I’m **Kanishk Chahar**, an engineering student focused on **DevSecOps and cybe
 
 **[Domain Security Analyzer](https://github.com/Kanishkchahar/domain-security-analyzer)**
 
-My Python dashboard checks DNS, email authentication, and TLS. It runs as a non-root user in Docker.
+My dashboard checks DNS, email authentication, and TLS. Each finding includes evidence and suggested fixes.
 
-[Dockerfile](https://github.com/Kanishkchahar/domain-security-analyzer/blob/main/Dockerfile) · [Sample findings](https://github.com/Kanishkchahar/domain-security-analyzer/blob/main/screenshots/03-findings.png)
+[Dashboard](https://domain-security-analyzer.vercel.app/) · [Dockerfile](https://github.com/Kanishkchahar/domain-security-analyzer/blob/main/Dockerfile) · [Findings](https://github.com/Kanishkchahar/domain-security-analyzer/blob/main/screenshots/03-findings.png)
 
 </td>
 <td width="50%" valign="top">
@@ -28,7 +28,7 @@ My Python dashboard checks DNS, email authentication, and TLS. It runs as a non-
 
 **[Yoru Dotfiles](https://github.com/Kanishkchahar/yoru-dotfiles)**
 
-GitHub Actions tests my installer on Arch and Fedora as a non-root user. The workflow has read-only access to the code.
+I test my installer on Arch and Fedora as a non-root user. The CI workflow has read-only access to the repository.
 
 [CI workflow](https://github.com/Kanishkchahar/yoru-dotfiles/blob/main/.github/workflows/checks.yml) · [Test runs](https://github.com/Kanishkchahar/yoru-dotfiles/actions)
 
@@ -46,9 +46,9 @@ GitHub Actions tests my installer on Arch and Fedora as a non-root user. The wor
 
 **[Wireshark traffic analysis](https://github.com/Kanishkchahar/wireshark-assignment)**
 
-I answered 20 questions about a packet capture and documented the TShark filters for DHCP, DNS, and SMB traffic.
+Two hosts queried the same domain. I compared DNS, HTTP, and TLS traffic to identify which client made the connection.
 
-[Analysis and filters](https://github.com/Kanishkchahar/wireshark-assignment/blob/main/ANSWERS.md)
+[Case study](https://github.com/Kanishkchahar/wireshark-assignment#which-client-visited-a-site) · [20 answers and filters](https://github.com/Kanishkchahar/wireshark-assignment/blob/main/ANSWERS.md)
 
 </td>
 <td width="50%" valign="top">
@@ -75,7 +75,7 @@ I assessed a vulnerable Linux VM in an isolated lab. My report includes evidence
 
 **[AWS Cost Optimizer](https://github.com/Kanishkchahar/cloud-cost-optimizer-for-AWS)**
 
-My Python CLI and Flask dashboard flag unused resources across AWS regions and estimate monthly savings.
+My CLI and Flask dashboard flag unused Elastic IPs and unattached EBS volumes across AWS regions and estimate monthly savings.
 
 [Resource checks](https://github.com/Kanishkchahar/cloud-cost-optimizer-for-AWS/tree/main/scanner)
 
@@ -94,9 +94,19 @@ I fixed eight setup issues across five Linux VMs and documented how to configure
 </tr>
 </table>
 
-<samp>↳ Learning Kubernetes</samp> · [Minikube manifests and notes](https://github.com/Kanishkchahar/k8s-course)
+**Kubernetes lab** · [Service routing diagram](https://github.com/Kanishkchahar/k8s-course#service-routing) · [Minikube manifests](https://github.com/Kanishkchahar/k8s-course)
+
+The diagram shows why two services select the same web pods and how to check the labels in Minikube.
 
 ### <img src="assets/prompt.svg" alt="~ ❯" align="center"> <samp>ls certificates/</samp>
+
+**Cloud and security training** · [View credentials on LinkedIn](https://www.linkedin.com/in/kanishk-chahar34/details/certifications/)
+
+- **Cyberyaan** · Ethical Hacking Expert
+- **AWS SimuLearn** · Cloud Practitioner, Core Security Concepts
+- **AWS Cloud Quest** · Cloud Practitioner
+- **AWS Educate** · Getting Started with Networking, Getting Started with Storage
+- **Google Cloud** · [Set Up an App Dev Environment on Google Cloud](https://www.credly.com/badges/533a3104-abe6-42dc-a0a4-faa98bffcd54/public_url), [The Basics of Google Cloud Compute](https://www.credly.com/badges/75f12d3b-f943-449f-a2f0-09d9f214bf87/public_url)
 
 **Boot.dev course certificates**
 
@@ -114,4 +124,7 @@ I fixed eight setup issues across five Linux VMs and documented how to configure
 </tr>
 </table>
 
-<img src="assets/prompt.svg" alt="~ ❯" align="center"> <samp>█</samp>
+### <img src="assets/prompt.svg" alt="~ ❯" align="center"> <samp>gh run list</samp>
+
+[![Yoru Dotfiles checks](https://github.com/Kanishkchahar/yoru-dotfiles/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Kanishkchahar/yoru-dotfiles/actions/workflows/checks.yml)
+[![Profile checks](https://github.com/Kanishkchahar/Kanishkchahar/actions/workflows/profile.yml/badge.svg?branch=main)](https://github.com/Kanishkchahar/Kanishkchahar/actions/workflows/profile.yml)
