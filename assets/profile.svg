@@ -1,13 +1,13 @@
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1190" height="376" viewBox="0 0 1190 376" role="img" aria-labelledby="title desc">
   <title id="title">Kanishk Chahar</title>
-  <desc id="desc">KANISHK in block lettering. DevOps, cloud infrastructure and Linux.</desc>
+  <desc id="desc">KANISHK in block lettering. DevSecOps, cloud and cybersecurity.</desc>
   <rect width="1190" height="376" rx="22" fill="#171622"/>
   <circle cx="40" cy="33" r="8" fill="#eb6f92"/>
   <circle cx="67" cy="33" r="8" fill="#f6c177"/>
   <circle cx="94" cy="33" r="8" fill="#9ccfd8"/>
   <g font-family="monospace" text-anchor="middle">
     <text x="595" y="41" font-size="24" fill="#c7c0d8">kanishk@arch ~ zsh</text>
-    <text x="595" y="341" font-size="30" fill="#e0def4">DevOps <tspan fill="#9ccfd8">/</tspan> Cloud Infrastructure <tspan fill="#9ccfd8">/</tspan> Linux</text>
+    <text x="595" y="341" font-size="30" fill="#e0def4">DevSecOps <tspan fill="#9ccfd8">/</tspan> Cloud <tspan fill="#9ccfd8">/</tspan> Cybersecurity</text>
   </g>
   <!-- Each block is 18 by 38 units. The two outlines reuse the same letter shapes. -->
   <defs>
