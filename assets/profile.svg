@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="376" viewBox="0 0 1190 376" role="img" aria-labelledby="title desc">
+  <title id="title">Kanishk Chahar</title>
+  <desc id="desc">KANISHK in block lettering. DevOps, cloud infrastructure and Linux.</desc>
+  <rect width="1190" height="376" rx="22" fill="#171622"/>
+  <circle cx="40" cy="33" r="8" fill="#eb6f92"/>
+  <circle cx="67" cy="33" r="8" fill="#f6c177"/>
+  <circle cx="94" cy="33" r="8" fill="#9ccfd8"/>
+  <g font-family="monospace" text-anchor="middle">
+    <text x="595" y="41" font-size="24" fill="#c7c0d8">kanishk@arch ~ zsh</text>
+    <text x="595" y="341" font-size="30" fill="#e0def4">DevOps <tspan fill="#9ccfd8">/</tspan> Cloud Infrastructure <tspan fill="#9ccfd8">/</tspan> Linux</text>
+  </g>
+  <g font-family="'DejaVu Sans Mono',monospace" font-size="33.2" xml:space="preserve" style="white-space:pre">
+    <text x="65" y="103" fill="#ebbcba">██╗  ██╗ █████╗ ███╗   ██╗██╗███████╗██╗  ██╗██╗  ██╗</text>
+    <text x="65" y="141" fill="#e3b7c5">██║ ██╔╝██╔══██╗████╗  ██║██║██╔════╝██║  ██║██║ ██╔╝</text>
+    <text x="65" y="179" fill="#dbb2d0">█████╔╝ ███████║██╔██╗ ██║██║███████╗███████║█████╔╝</text>
+    <text x="65" y="217" fill="#cfacdc">██╔═██╗ ██╔══██║██║╚██╗██║██║╚════██║██╔══██║██╔═██╗</text>
+    <text x="65" y="255" fill="#c4a7e7">██║  ██╗██║  ██║██║ ╚████║██║███████║██║  ██║██║  ██╗</text>
+    <text x="65" y="293" fill="#b098d6">╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝</text>
+  </g>
+</svg>
