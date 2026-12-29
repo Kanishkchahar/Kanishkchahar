@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="24" viewBox="0 0 68 24">
+  <title>Home directory prompt</title>
+  <path fill="#ebbcba" d="M4 0H29L39 12 29 24H4Q0 24 0 20V4Q0 0 4 0"/>
+  <path fill="#c4a7e7" d="M33 0H42L52 12 42 24H33L43 12Z"/>
+  <path fill="#9ccfd8" d="M46 0H51L61 12 51 24H46L56 12Z"/>
+  <path d="M9 13Q12 8 17 12T25 11" fill="none" stroke="#171622" stroke-linecap="round" stroke-width="2.6"/>
+</svg>
