@@ -4,6 +4,8 @@
 
 I’m **Kanishk Chahar**, an engineering student working on **DevSecOps and cybersecurity**. I build Python tools for AWS and domain security, test Linux installers in CI, and analyze packet captures with Wireshark.
 
+[![Open my portfolio](assets/portfolio.svg)](https://kanishk-portfolio-dun.vercel.app/)
+
 **Open to DevOps, DevSecOps, and cybersecurity roles.**<br>
 [LinkedIn](https://www.linkedin.com/in/kanishk-chahar34) · [Email](mailto:kanishkchahar34@gmail.com) · [TryHackMe](https://tryhackme.com/p/101kanishk) · [Credly](https://www.credly.com/users/kanishk-chahar) · [Repositories](https://github.com/Kanishkchahar?tab=repositories)
 

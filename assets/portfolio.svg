@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="38" viewBox="0 0 212 38">
+  <title>Open my portfolio</title>
+  <rect width="212" height="38" rx="8" fill="#171622"/>
+  <path fill="#ebbcba" d="M8 0H32L46 19 32 38H8Q0 38 0 30V8Q0 0 8 0"/>
+  <path fill="#c4a7e7" d="M36 0H44L58 19 44 38H36L50 19Z"/>
+  <path fill="#9ccfd8" d="M48 0H52L66 19 52 38H48L62 19Z"/>
+  <path d="m11 13 6 6-6 6m9 0h8" fill="none" stroke="#171622" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="133" y="24" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="bold" fill="#e0def4">Open portfolio</text>
+  <path d="M193 23l8-8m-8 0h8v8" fill="none" stroke="#9ccfd8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
